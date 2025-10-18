@@ -1,0 +1,78 @@
+# Node modules
+node_modules/
+
+# Build output
+build/
+
+# CRA / React
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# OneDrive files (Windows)
+~$*
+
+# Misc
+dist/
+**/dist/
+.pnp.js
+.pnp/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Optional npm cache directory
+.npm
+
+# macOS
+.DS_Store
+
+# Windows image file caches
+Thumbs.db
+
+# Local env for mac / windows
+local.env
+
+# Lock files (keep one if you use Yarn/PNPM)
+# package-lock.json
+# yarn.lock
+
+# Ignore build artifacts from CI
+.tmp
+
+# Coverage reports
+coverage/
+
+# Ignore asset files
+src/assets/music/*.mp3
+src/assets/music/*.wav
+src/assets/images/*.png
+src/assets/images/*.jpg
+src/assets/images/*.jpeg
